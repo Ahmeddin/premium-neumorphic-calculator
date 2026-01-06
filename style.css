@@ -1,0 +1,114 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+body {
+    background: #e0e5ec;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.calc-container {
+    background: #e0e5ec;
+    width: 360px;
+    padding: 25px;
+    border-radius: 30px;
+    box-shadow: 20px 20px 60px #bec3c9, -20px -20px 60px #ffffff;
+}
+
+.brand {
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    color: #a3b1c6;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.screen {
+    width: 100%;
+    background: #e0e5ec;
+    margin-bottom: 30px;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: inset 6px 6px 12px #bec3c9, inset -6px -6px 12px #ffffff;
+    text-align: right;
+}
+
+#history {
+    font-size: 14px;
+    color: #7d8da6;
+    min-height: 20px;
+    margin-bottom: 5px;
+}
+
+#display {
+    width: 100%;
+    background: transparent;
+    border: none;
+    outline: none;
+    font-size: 2.5rem;
+    color: #44474b;
+    text-align: right;
+    font-weight: 700;
+}
+
+.input-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+button {
+    width: 60px;
+    height: 60px;
+    border-radius: 16px;
+    font-size: 1.2rem;
+    font-weight: 700;
+    border: none;
+    cursor: pointer;
+    background: #e0e5ec;
+    color: #44474b;
+    box-shadow: 6px 6px 12px #bec3c9, -6px -6px 12px #ffffff;
+    transition: all 0.2s ease;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+button:active {
+    box-shadow: inset 4px 4px 8px #bec3c9, inset -4px -4px 8px #ffffff;
+    transform: scale(0.98);
+}
+
+.operator {
+    color: #4f46e5;
+}
+
+.ac { color: #ef4444; }
+.del { color: #f59e0b; }
+
+.equal {
+    background: #4f46e5;
+    color: #ffffff;
+    box-shadow: 6px 6px 12px #bec3c9, -2px -2px 6px #ffffff;
+}
+
+.equal:hover {
+    background: #4338ca;
+}
+
+.equal:active {
+    background: #4f46e5;
+    box-shadow: inset 4px 4px 8px #3730a3;
+}
+
+.secondary {
+    font-size: 1rem;
+    color: #7d8da6;
+}
